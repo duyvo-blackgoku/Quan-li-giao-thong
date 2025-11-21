@@ -21,7 +21,7 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{211f3be0-23e7-4e5d-9def-adb28d66bc90}</ProjectGuid>
+    <ProjectGuid>{b3cf3025-2d4f-4539-a163-720520ab7107}</ProjectGuid>
     <RootNamespace>Buoi10</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
